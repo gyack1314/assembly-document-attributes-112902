@@ -1,0 +1,8 @@
+variant city
+variant fleet
+node base depends carrier and plug
+inherit carrier.supply = base.supply
+derive base.port = carrier.port
+derive base.supply = if variant=fleet then port.supplier else Atlas
+derive carrier.port = spec(carrier.supply).port
+choose plug matching base.port

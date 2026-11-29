@@ -1,0 +1,73 @@
+{
+  "suppliers": {
+    "Atlas": {
+      "port": "thin"
+    },
+    "Beacon": {
+      "port": "wide"
+    }
+  },
+  "portSupplier": {
+    "thin": "Atlas",
+    "wide": "Beacon"
+  },
+  "plugs": {
+    "thin": [
+      "T1"
+    ],
+    "wide": [
+      "W1"
+    ]
+  },
+  "choices": [
+    {
+      "variant": "city"
+    },
+    {
+      "variant": "fleet"
+    }
+  ],
+  "events": [
+    [
+      "preview",
+      "fleet"
+    ],
+    [
+      "choose",
+      "fleet",
+      "wide"
+    ],
+    [
+      "issue",
+      "fleet",
+      "O1"
+    ],
+    [
+      "rename",
+      "Beacon",
+      "BeaconGroup"
+    ],
+    [
+      "revisePort",
+      "Beacon",
+      "thin"
+    ],
+    [
+      "validate",
+      "O1"
+    ]
+  ],
+  "archives": [
+    {
+      "order": "O0",
+      "variant": "city",
+      "supplier": "Atlas",
+      "plug": "T1",
+      "port": "thin"
+    }
+  ],
+  "oscillating": {
+    "thin": "Beacon",
+    "wide": "Atlas"
+  }
+}
