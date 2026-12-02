@@ -3,10 +3,19 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "description": "用料语言（BOML）：编译、运行与订单复验入口",
   "engines": {
     "node": "22.x"
   },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "compile": "node src/cli.mjs compile",
+    "run": "node src/cli.mjs run",
+    "replay": "node src/cli.mjs replay",
+    "impact": "node src/cli.mjs impact",
+    "inspect": "node inspect-inputs.mjs"
   }
 }
